@@ -12,7 +12,7 @@
  
 ### Overview
 
-TD-IFusion is a task-driven multimodal image fusion framework designed to improve semantic segmentation by effectively combining visible and infrared image modalities. The framework utilizes DeepLabV3+ as the segmentation backbone, and its modular design allows easy adaptation to other high-performance segmentation models depending on the specific application or computational requirements.
+TD-IFusion is a task-driven multimodal image fusion framework designed to improve semantic segmentation by effectively combining visible and infrared image modalities. The framework utilizes DeepLabV3 as the segmentation backbone, and its modular design allows easy adaptation to other high-performance segmentation models depending on the specific application or computational requirements.
 
 ---
 
